@@ -1,0 +1,2 @@
+# Parser
+This repository contains Python scripts to parse and analyze web server access logs. The parse_log.py script processes log files using regex to extract key fields (IP/hostname, timestamp, method, URL, status, bytes) and saves them to a CSV file. The analyze_log.py script performs detailed analysis, answering questions like top IP addresses, most requested URLs, HTTP method usage, status code distribution, peak traffic hours, and 404 error details.
